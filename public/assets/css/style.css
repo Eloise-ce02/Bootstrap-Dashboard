@@ -1,0 +1,153 @@
+.card {
+  border: none !important;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px 0 rgba(142, 153, 164, 0.267); /* Custom card style: remove default Bootstrap border, add soft box-shadow */
+}
+/* Side bar */
+.sidebar-hr {
+  opacity: 1;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  color: #5c5b5b;
+  border-top: 1.5px solid #5c5b5b;
+}
+.sidebar-title {
+  color: #d4d6db;
+  font-weight: 600;
+}
+.sidebar-icon {
+  font-size: 1.3rem;
+  color: #d4d6db;
+}
+
+/* Top bar */
+.dashboard-title {
+  color: #3c3e49;
+  font-weight: 600;
+}
+.icon-box .bi {
+  font-size: 1.3rem;
+  color: #94a3b8;
+}
+.notification-dot {
+  left: 52%;
+  top: 4px;
+  width: 12px;
+  height: 12px;
+  background: #2866ff;
+  border-radius: 50%;
+  border: 2px solid #fff;
+}
+.vertical-divider {
+  width: 2px;
+  height: 38px;
+  background: #e5e7eb;
+  border-radius: 2px;
+}
+.username {
+  color: #3c3e49;
+  margin-left: 0.25rem;
+}
+.avatar-image {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border: 3px solid #e3e3e3;
+}
+
+/* Trends card */
+.trends-card {
+  position: relative;
+  overflow: visible; /* Allow the vertical divider to overflow */
+}
+.trends-date {
+  color: #878f9a;
+  opacity: 0.7;
+}
+.trend-line-today {
+  display: inline-block;
+  width: 20px;
+  height: 3px;
+  background: #2866ff;
+  border-radius: 2px;
+  margin-right: 6px;
+}
+.trend-line-yesterday {
+  display: inline-block; /* For proper spacing, change to inline-block */
+  width: 20px;
+  height: 3px;
+  background: #878f9a;
+  opacity: 0.7;
+  border-radius: 2px;
+  margin-right: 6px;
+}
+.caption {
+  color: #878f9a;
+  opacity: 0.7;
+}
+.trends-graph {
+  border-radius: 12px;
+  background: #f5f6fa;
+}
+.vertical-divider {
+  position: absolute;
+  top: 0;
+  right: -12px;
+  width: 1.5px;
+  height: 100%;
+  background: #e5e7eb;
+  z-index: 2;
+}
+@media (max-width: 767px) {
+  .vertical-divider {
+    display: none;
+  }
+}
+
+/* Unresolved tickets & tasks */
+.group-label {
+  opacity: 0.6;
+}
+.support-group {
+  color: #000c5a;
+}
+.view-details-link {
+  color: #2866ff !important; /* Ensure link color overrides Bootstrap defaults */
+}
+.new-task-label {
+  opacity: 0.5;
+}
+.plus-btn {
+  width: 25px;
+  height: 25px;
+  padding: 0;
+  box-shadow: none;
+  background: #f5f6fa;
+  border: 1.5px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+.plus-icon {
+  font-size: 1.3rem;
+  color: #bbb;
+}
+.badge-urgent {
+  background: #ff8121;
+  color: #fff;
+  font-weight: 500;
+  border-radius: 8px;
+}
+.badge-new {
+  background: #37c898;
+  color: #fff;
+  font-weight: 500;
+  border-radius: 8px;
+}
+.badge-default {
+  background: #e3e7f0;
+  color: #7f8ca6;
+  font-weight: 500;
+  border-radius: 8px;
+}
